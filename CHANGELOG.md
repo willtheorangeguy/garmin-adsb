@@ -1,4 +1,6 @@
-# v0.2.0 development preview
+# v0.2.0
+
+Browse nearby aircraft by distance, speed or altitude. Enable registry lookup in settings for aircraft type and registration.
 
 Requires WristLab Gateway v2. Adds deeper browsing, service summaries, favourites, diagnostics and charts on supported metrics. Management requires explicit grants.
 
