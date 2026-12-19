@@ -75,10 +75,10 @@
     "configMax" : null,
     "configMaxLength" : null
   }, {
-    "key" : "manage",
+    "key" : "online",
     "valueType" : "boolean",
     "defaultValue" : false,
-    "configTitle" : "manage",
+    "configTitle" : "online",
     "configPrompt" : null,
     "configType" : "boolean",
     "configError" : null,
@@ -93,8 +93,6 @@
   "supportsLiveValidation" : false,
   "languages" : {
     "valyrian" : {
-      "M15" : "15",
-      "baseUrl" : "Gateway HTTPS URL (no trailing slash)",
       "M0" : "Off",
       "instanceName" : "Instance name",
       "minutes" : "Refresh minutes",
@@ -103,7 +101,11 @@
       "M30" : "30",
       "token" : "Access token",
       "manage" : "Enable controls",
-      "AppName" : "WristLab ADSB"
+      "AppName" : "WristLab ADSB",
+      "M15" : "15",
+      "baseUrl" : "Gateway HTTPS URL (no trailing slash)",
+      "hide" : "Hide stopped guests",
+      "online" : "Look up aircraft type and registration"
     }
   }
 }

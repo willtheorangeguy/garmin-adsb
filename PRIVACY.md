@@ -1,1 +1,2 @@
 The app sends its scoped token to the configured gateway over HTTPS through Garmin Connect. Readings are cached on the watch. Keep generated settings private, delete local copies after transfer and revoke access before transferring the watch. No developer analytics are included.
+Optional aircraft registry lookups send the selected ICAO hex identifier from the gateway to adsbdb. The provider sees the gateway public IP. The watch setting defaults to off.
